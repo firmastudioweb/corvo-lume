@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corvo &amp; Lume</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="letra/tenor.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+<script>try{if((location.search.includes("animar")||!matchMedia("(prefers-reduced-motion: reduce)").matches)&&document.createElement("canvas").getContext("webgl2"))document.documentElement.className="con3d"}catch(e){}</script>
+</head>
+<body>
+<a class="salta" href="#peluqueria">Saltar la animación</a>
+<header class="barra">
+  <a class="logo" href="#inicio" data-d="nombre">Corvo &amp; Lume</a>
+  <span class="borrador" hidden>Ejemplo</span>
+  <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#donde">Dónde estamos</a><a class="cita-b" href="#cita">Pedir cita</a></nav>
+  <button type="button" class="menu-b" popovertarget="menu">Menú</button>
+</header>
+<div id="menu" popover><nav aria-label="Menú"><a href="#peluqueria">La barbería</a><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#resenas">Reseñas</a><a href="#donde">Dónde estamos</a><a href="#cita">Pedir cita</a></nav><button type="button" popovertarget="menu" popovertargetaction="hide">Cerrar</button></div>
+
+<main>
+<section id="inicio" class="escena" aria-label="La máquina, las herramientas y los productos">
+  <div class="fijo">
+    <picture class="poster"><source media="(max-aspect-ratio:1/1)" srcset="img/poster-movil.webp"><img src="img/poster.webp" alt="Máquina de cortar el pelo negra y plateada sobre fondo oscuro" width="1600" height="900" loading="lazy"></picture>
+    <canvas class="lienzo" aria-hidden="true"></canvas>
+    <div class="carga" role="status"><i></i><span class="solo-lector">Preparando la escena</span></div>
+
+    <div class="acto portada" data-de="-1" data-a=".075">
+      <h1 data-d="nombre">Corvo &amp; Lume</h1>
+      <p class="frase" data-d="frase"></p>
+      <p class="ciudad" data-hueco="ciudad"></p>
+      <div class="acciones solo-ancho"><a class="boton" href="#cita">Pedir cita</a><a class="boton linea" data-tel>Llamar</a></div>
+    </div>
+    <div class="acto" data-de=".205" data-a=".345">
+      <h2>Se oye antes de verse</h2>
+      <p>El zumbido de la máquina, el peine, un par de toques de tijera.</p>
+    </div>
+    <div class="acto" data-de=".455" data-a=".625">
+      <h2>Cada cosa en su sitio</h2>
+      <p>La herramienta que toca y el producto que toca, según tu pelo.</p>
+    </div>
+    <div class="acto dia" data-de=".905" data-a="9">
+      <h2>Lo que usamos en tu pelo</h2>
+      <p>Toca un envase para ver la marca y para qué sirve.</p>
+    </div>
+    <div class="nombres" aria-label="Productos sobre la mesa"></div>
+  </div>
+</section>
+
+<section id="peluqueria" class="pelu">
+  <h2>La barbería</h2>
+  <div class="quien" data-hueco="quien"></div>
+  <div class="fotos"></div>
+</section>
+
+<section id="servicios" class="servicios">
+  <figure><img src="img/herramientas.webp" alt="Brocha, tijeras y peine de barbero a contraluz, imagen creada en 3D" width="1200" height="1500" loading="lazy"></figure>
+  <div>
+    <h2>Servicios</h2>
+    <ul class="lista"></ul>
+    <a class="boton claro" href="#cita">Pedir cita</a>
+  </div>
+</section>
+
+<section id="productos" class="productos">
+  <header><h2>¿Tenemos lo que buscas?</h2><p>Estos son los productos que usamos. No se compran por la web: mira cuál es y pídelo en la barbería.</p></header>
+  <div class="filtro" role="group" aria-label="Filtrar por tipo"></div>
+  <ul class="rejilla"></ul>
+  <p class="nota aviso-muestra"></p>
+</section>
+
+<section id="resenas" class="resenas">
+  <div class="res-cab"><h2>Lo que dicen los clientes</h2><div class="nota-g"></div></div>
+  <div class="opiniones" tabindex="0" role="region" aria-label="Reseñas"></div>
+</section>
+
+<section id="cita" class="cita">
+  <header><h2>Pide cita</h2><p class="o-llama"></p></header>
+  <form class="agenda" novalidate>
+    <fieldset class="paso servs"><legend>Qué te hacemos</legend><div class="op-serv"></div></fieldset>
+    <div class="dos">
+      <fieldset class="paso"><legend class="solo-lector">Qué día</legend><div class="mes"></div></fieldset>
+      <fieldset class="paso"><legend class="dia-t">Elige un día</legend><div class="op-hora" aria-live="polite"></div></fieldset>
+    </div>
+    <fieldset class="paso contacto-f"><legend>Cómo te localizamos</legend>
+      <label>Nombre<input name="nombre" autocomplete="name" required maxlength="60"><small class="err" id="e-nombre"></small></label>
+      <label>Teléfono<input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"><small class="err" id="e-telefono"></small></label>
+      <label>Correo, si quieres<input name="correo" type="email" autocomplete="email" autocapitalize="none" maxlength="90"><small class="err" id="e-correo"></small></label>
+      <label class="acepta"><input type="checkbox" name="acepta" required><span>He leído la <a href="privacidad.html" target="_blank">información de privacidad</a> y me parece bien que uséis mis datos para esta cita.</span><small class="err" id="e-acepta"></small></label>
+    </fieldset>
+    <div class="cierre"><p class="resumen" aria-live="polite"></p><button class="boton">Pedir esta cita</button></div>
+    <p class="aviso-form" role="alert"></p>
+  </form>
+  <div class="hecha" tabindex="-1" hidden></div>
+  <p class="demo solo-borrador">Demostración: las citas se guardan solo en este aparato y no le llegan a nadie todavía. <a href="panel.html">Abrir el panel de citas</a></p>
+</section>
+
+<section id="donde" class="donde">
+  <div class="mapa"></div>
+  <div class="datos">
+    <h2>Dónde estamos</h2>
+    <p class="dir" data-hueco="direccion"></p>
+    <div class="ir"></div>
+    <h3>Horario</h3>
+    <table class="horas"></table>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <p class="pie-n" data-d="nombre">Corvo &amp; Lume</p>
+  <div class="pie-t"><div class="p-contacto"></div><div class="p-redes"></div><div><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a class="solo-borrador" href="panel.html">Panel de citas (demo)</a></div></div>
+  <p class="creditos">Los envases son dibujos en 3D hechos para esta web, no fotos del fabricante. STMNT Grooming Goods, Schwarzkopf Professional y Silhouette son marcas de sus dueños.</p>
+</footer>
+
+<nav class="fijos" aria-label="Contacto rápido"></nav>
+<dialog class="ficha" aria-labelledby="ficha-t"></dialog>
+<script src="datos.js"></script>
+<script type="module" src="web.js"></script>
+</body>
+</html>

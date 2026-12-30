@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agenda de Corvo &amp; Lume</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body class="panel">
+<header class="p-barra"><a class="logo" href="index.html" data-d="nombre">Corvo &amp; Lume</a><span>Agenda</span><a class="p-web" href="index.html">Ver la web</a></header>
+<p class="p-demo solo-borrador">Demostración. Las citas están solo en este aparato y este panel no tiene contraseña: cualquiera con el enlace puede abrirlo. Antes de usarlo con clientes hay que conectarlo a una base de datos con acceso propio.</p>
+<main>
+  <div class="p-cab">
+    <div><h1 class="p-titulo"></h1><p class="p-cuenta" aria-live="polite"></p></div>
+    <div class="p-acc"><button type="button" class="boton" data-abre="cita">Añadir cita</button><button type="button" class="boton linea" data-abre="bloqueo">Bloquear horas</button></div>
+  </div>
+  <div class="p-nav">
+    <div class="p-mueve"><button type="button" data-ir="-1" aria-label="Anterior"></button><button type="button" data-ir="0">Hoy</button><button type="button" data-ir="1" aria-label="Siguiente"></button></div>
+    <div class="p-vista" role="group" aria-label="Vista"><button type="button" data-vista="dia">Día</button><button type="button" data-vista="semana">Semana</button></div>
+  </div>
+  <section class="p-pend" hidden aria-label="Citas por confirmar"></section>
+  <section class="p-agenda" aria-label="Agenda"></section>
+  <details class="p-canc" hidden><summary></summary><ul></ul></details>
+  <button type="button" class="p-vacia solo-borrador">Borrar todas las citas de este aparato</button>
+</main>
+<dialog class="panel-d"></dialog>
+<script src="datos.js"></script>
+<script type="module" src="panel.js"></script>
+</body>
+</html>
