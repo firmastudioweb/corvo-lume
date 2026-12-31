@@ -159,7 +159,7 @@ html:not(.con3d) .acto h1{font-size:clamp(56px,13vw,180px);margin-bottom:20px;te
   .pie-t{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-height:520px) and (min-aspect-ratio:1/1){.con3d .acto{bottom:calc(16px + var(--barra-abajo))}.con3d .acto h2{font-size:32px}.acto p{margin-top:8px;font-size:15px}.portada .boton{margin-top:12px;min-height:44px}}
-@media(prefers-reduced-motion:reduce){*,*::backdrop{animation:none!important;transition-duration:.01ms!important}}
+
 .con3d .fijo::before{content:"";position:absolute;z-index:1;pointer-events:none;inset:0 0 auto;height:120px;background:linear-gradient(rgb(5 5 6/.72),transparent);opacity:var(--velo,1)}
 html:not(.con3d) .acto.dia p{display:none}
 .con3d .fijo::before,.con3d .fijo::after{will-change:opacity}
